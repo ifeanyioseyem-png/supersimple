@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Debicas Ventures | Boutique in Ikeja, Lagos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://wa.me/2348023292347" class="float">💬</a>
+
+<div class="hero">
+<p class="top-badge">IKEJA, LAGOS • debicasventures.com</p>
+<h1>DEBICAS<br><span>VENTURES</span></h1>
+<p class="hero-sub">Elegant Fashion for the Modern Woman • Corporate • Casual • Bags • Shoes<br>Owned by Mama Deborah • Trusted by 500+ Women in Ikeja</p>
+<a href="#shop" class="btn">Shop Collection</a>
+<a href="https://wa.me/2348023292347" class="btn btn-black">Chat on WhatsApp</a>
+</div>
+
+<div class="container" id="shop">
+<h2 class="center">New Arrivals at Debicas Ventures 🔥</h2>
+<p class="center sub-text">Tap Buy → Order instantly on Mama Deborah's WhatsApp</p>
+
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?q=80&w=600" alt="Corporate Gown">
+<div class="info"><h3>Corporate Office Gown</h3><p class="price">₦18,000</p><button class="btn buy-btn" onclick="buy('Corporate Office Gown - ₦18,000')">Buy on WhatsApp</button></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=600" alt="Two Piece">
+<div class="info"><h3>Chic Two-Piece Set</h3><p class="price">₦16,500</p><button class="btn buy-btn" onclick="buy('Chic Two-Piece Set - ₦16,500')">Buy on WhatsApp</button></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?q=80&w=600" alt="Top Pant">
+<div class="info"><h3>Classy Top + Pant</h3><p class="price">₦14,500</p><button class="btn buy-btn" onclick="buy('Classy Top + Pant - ₦14,500')">Buy on WhatsApp</button></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600" alt="Bag">
+<div class="info"><h3>Designer Hand Bag</h3><p class="price">₦12,000</p><button class="btn buy-btn" onclick="buy('Designer Hand Bag - ₦12,000')">Buy on WhatsApp</button></div>
+</div>
+</div>
+
+<div class="form-box">
+<h3 class="center">Need Help With Your Size?</h3>
+<p class="center sub-text">We will send you options on WhatsApp</p>
+<form onsubmit="sendForm(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Your WhatsApp Number" required>
+<select id="size"><option value="">Your Size</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+<textarea id="msg" placeholder="What do you want? e.g. Office gown"></textarea>
+<button class="btn dark-full">Send to Debicas Ventures</button>
+</form>
+</div>
+</div>
+
+<div class="footer">
+<h3>DEBICAS VENTURES</h3>
+<p>📍 Ikeja, Lagos • ogba aguda no4 shonola street<br>Delivery in Ikeja Today • Nationwide Delivery • Pay on Delivery</p>
+<p style="margin-top:12px">📞 08023292347• 🌐 debicasventures.com • IG: @debicasventures</p>
+</div>
+
+<script>
+function buy(p){
+ let num="2348023292347";
+ window.open(`https://wa.me/${num}?text=${encodeURIComponent("Hello Debicas Ventures! I want to buy "+p+" . Is it available in Ikeja?")}`,"_blank");
+}
+function sendForm(e){
+ e.preventDefault();
+ let num="2348023292347";
+ let t=`*DEBICAS VENTURES INQUIRY*%0AName: ${document.getElementById('name').value}%0APhone: ${document.getElementById('phone').value}%0ASize: ${document.getElementById('size').value}%0AWant: ${document.getElementById('msg').value}`;
+ window.open(`https://wa.me/${num}?text=${t}`,"_blank");
+}
+</script>
+</body>
+</html>
+</html>
